@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- Use local files -->
+    <link rel="stylesheet" href="styles/shadcn-classless.min.css">
+    <link rel="stylesheet" href="styles/style.css">
+
+    <script src="scripts/libs/htmx.min.js"></script>
+    <script src="scripts/libs/translator.min.js"></script>
+    <script src="scripts/libs/lucide.min.js"></script>
+    <script defer src="scripts/libs/alpine.min.js"></script>
+
+    <!-- Use cdn -->
+    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/nandaleio/shadcn-classless@main/dist/shadcn-classless.css"> -->
+
+    
+    <!-- <script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.10/dist/htmx.min.js" integrity="sha384-H5SrcfygHmAuTDZphMHqBJLc3FhssKjG7w/CeCpFReSfwBWDTKpkzPP8c+cLsK+V" crossorigin="anonymous"></script> -->
+    <!-- <script src="https://unpkg.com/lucide@latest"></script> -->
+    <!-- <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script> -->
+
+    <script defer src="scripts/script.js"></script>
+</head>
+<body>
+          <aside role="navigation" id="demo-sidebar" class="demo-sidebar-open">
+
+            <header>
+              <div class="demo-sidebar-header">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="gallery-vertical-end" class="lucide lucide-gallery-vertical-end"><path d="M7 2h10"></path><path d="M5 6h14"></path><rect width="18" height="12" x="3" y="10" rx="2"></rect></svg>
+                <span>
+                  <h6 style="margin-bottom: 0;">Acme Inc</h6>
+                  <small>Enterprise</small>
+                </span>
+              </div>
+            </header>
+
+            <main>
+              <small>Platform</small>
+              <div class="demo-sidenav-links">
+                <a href="#">Playground</a>
+                <a href="#">Models</a>
+                <a href="#">Documentation</a>
+                <a href="#">Settings</a>
+              </div>
+
+              <small>Projects</small>
+              <div class="demo-sidenav-links">
+                <a href="#">Design Engineering</a>
+                <a href="#">Sales &amp; Marketing</a>
+                <a href="#">Travel</a>
+                <a href="#">More</a>
+              </div>
+            </main>
+
+            <footer>
+              <div class="demo-sidebar-header">
+                <img src="https://picsum.photos/32" alt="avatar" avatar>
+                <span>
+                  <h6 style="margin-bottom: 0;">Nandaleio</h6>
+                  <small>&amp; Fordus</small>
+                </span>
+              </div>
+            </footer>
+
+          </aside>
+          
+          <div class="demo-sidenav-content">
+            <nav breadcrumb="&gt;" id="sidebar-toggle-btn" onclick="toggleSideBar()">
+              <a href="#" style="display: flex; align-items: center;"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="panel-left" class="lucide lucide-panel-left"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M9 3v18"></path></svg> </a>
+              <a href="#">Building Your Application</a>
+              <a href="#">Data Fetching</a>
+            </nav>
+
+            <div skeleton style="width: 100%; height: 60%;"></div>
+            <div skeleton style="width: 100%; height: 30%;"></div>
+          </div>
+        <script>
+          function toggleSideBar() {
+            const sidebar = document.getElementById('demo-sidebar');
+            sidebar.classList.toggle('demo-sidebar-open');
+            sidebar.classList.toggle('demo-sidebar-close');
+          }
+        </script>
+</body>
+</html>
